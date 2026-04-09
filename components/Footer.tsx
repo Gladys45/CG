@@ -15,7 +15,7 @@ export default function Footer() {
           <div className="bg-black/50 absolute top-0 left-0 w-full h-full z-50"></div>
           <img
             className="w-full h-full object-cover"
-            src={'/assets/images/img10.jpeg'}
+            src={'/Technology & Data/aron-visuals-bZZp1PmHI0E-unsplash.jpg'}
             alt="image"
           />
         </div>
